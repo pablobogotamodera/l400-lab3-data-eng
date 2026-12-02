@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc" font-family="'Google Sans', 'Product Sans', Roboto, 'Helvetica Neue', Arial, sans-serif">
+  <title id="title">The Golden Circle for AI, by Eri Santos</title>
+  <desc id="desc">Three concentric circles. Inner circle WHY: Purpose plus Stakes and End State, rarely told to agents, guides every judgment call. Middle ring HOW: stack, conventions, constraints, sometimes told. Outer ring WHAT: the task or feature, always told.</desc>
+
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="80" y="95" font-size="54" font-weight="700" fill="#202124">The Golden Circle for AI</text>
+  <text x="82" y="140" font-size="26" fill="#5F6368">by Eri Santos · adapted from Simon Sinek's Golden Circle</text>
+
+  <!-- Circles -->
+  <g transform="translate(520,515)">
+    <circle r="330" fill="#E8F0FE" stroke="#4285F4" stroke-width="6"/>
+    <circle r="225" fill="#E6F4EA" stroke="#34A853" stroke-width="6"/>
+    <circle r="120" fill="#FEF7E0" stroke="#FBBC04" stroke-width="8"/>
+
+    <!-- WHY -->
+    <text y="-8" text-anchor="middle" font-size="64" font-weight="800" fill="#B06000">WHY</text>
+    <text y="30" text-anchor="middle" font-size="20" fill="#5F6368">Purpose +</text>
+    <text y="56" text-anchor="middle" font-size="20" fill="#5F6368">Stakes &amp; End State</text>
+
+    <!-- HOW -->
+    <text y="-160" text-anchor="middle" font-size="48" font-weight="800" fill="#188038">HOW</text>
+    <text y="-130" text-anchor="middle" font-size="19" fill="#5F6368">Stack · Conventions · Constraints</text>
+
+    <!-- WHAT -->
+    <text y="-268" text-anchor="middle" font-size="48" font-weight="800" fill="#1967D2">WHAT</text>
+    <text y="-240" text-anchor="middle" font-size="19" fill="#5F6368">The Task / Feature</text>
+  </g>
+
+  <!-- Callouts -->
+  <g font-size="26" fill="#202124">
+    <!-- WHY callout -->
+    <line x1="640" y1="515" x2="960" y2="640" stroke="#FBBC04" stroke-width="4"/>
+    <circle cx="960" cy="640" r="8" fill="#FBBC04"/>
+    <text x="985" y="632" font-weight="700" fill="#B06000">WHY: rarely told to agents</text>
+    <text x="985" y="668">Guides every gap-fill, suggestion</text>
+    <text x="985" y="700">and judgment call.</text>
+
+    <!-- HOW callout -->
+    <line x1="735" y1="430" x2="960" y2="450" stroke="#34A853" stroke-width="4"/>
+    <circle cx="960" cy="450" r="8" fill="#34A853"/>
+    <text x="985" y="442" font-weight="700" fill="#188038">HOW: sometimes told</text>
+    <text x="985" y="478">Shapes how the agent builds.</text>
+
+    <!-- WHAT callout -->
+    <line x1="820" y1="330" x2="960" y2="280" stroke="#4285F4" stroke-width="4"/>
+    <circle cx="960" cy="280" r="8" fill="#4285F4"/>
+    <text x="985" y="272" font-weight="700" fill="#1967D2">WHAT: always told</text>
+    <text x="985" y="308">Defines the task.</text>
+  </g>
+
+  <!-- Footer message -->
+  <rect x="960" y="770" width="560" height="70" rx="14" fill="#FEF7E0" stroke="#FBBC04" stroke-width="3"/>
+  <text x="1240" y="815" text-anchor="middle" font-size="28" font-weight="700" fill="#202124">Start with WHY. Save it in AGENTS.md.</text>
+</svg>
